@@ -1,0 +1,26 @@
+# Archivos de build de Gradle
+.gradle/
+build/
+app/build/
+
+# Archivos de IDE
+.idea/
+*.iml
+local.properties
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+*.tmp
+*.temp
+desktop.ini
+
+# Excluir rutas completas del sistema (para evitar que se suban carpetas padre)
+/Users/
+/HP/
+/Desktop/
+/Tarea_4toS/
+/ProgramacionMovi2/
+
+# Logs
+*.log
